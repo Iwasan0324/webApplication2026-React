@@ -102,6 +102,8 @@ export async function askGemini(question: string): Promise<AskAiResult> {
       model,
     };
   } catch (error: unknown) {
+    console.error('[askGemini] Error:', error);
+
     if (error instanceof AiServiceError) {
       throw error;
     }
