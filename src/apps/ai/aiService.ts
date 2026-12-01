@@ -23,7 +23,7 @@ export interface AskAiResult {
   model: string;
 }
 
-const DEFAULT_MODEL = 'gemini-2.5-flash';
+const DEFAULT_MODEL = 'gemini-3.5-flash';
 const DEFAULT_TIMEOUT_MS = 30000;
 
 function getTimeoutMs(): number {
